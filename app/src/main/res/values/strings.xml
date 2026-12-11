@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ShimejiFree</string>
+    <string name="app_subtitle">Ad-free, offline screen mascots</string>
+    <string name="import_shimeji_action">Import to ShimejiFree</string>
+    <string name="tile_label">ShimejiFree</string>
+    <string name="status_desc">Overlay service status</string>
+
+    <string name="status_idle">Idle</string>
+    <string name="status_hidden">Paused</string>
+    <string name="status_live_count">Live (%1$d)</string>
+
+    <string name="btn_launch">Start Mascots</string>
+    <string name="btn_stop">Stop Mascots</string>
+    <string name="btn_spawn_one">Spawn +1</string>
+    <string name="btn_recall_all">Recall All</string>
+
+    <string name="card_roster_title">Active Roster (%1$d/%2$d)</string>
+    <string name="card_roster_sub">Tap characters to add or remove them from your screen.</string>
+    <string name="badge_builtin">Built-in original</string>
+    <string name="badge_custom">Imported · %1$d frames</string>
+    <string name="btn_delete_pack_desc">Delete %1$s</string>
+
+    <string name="mascot_aoi">Aoi (Spirit Cat)</string>
+    <string name="mascot_kumo">Kumo (Cloud Fox)</string>
+    <string name="mascot_mame">Mame (Matcha Frog)</string>
+    <string name="mascot_hoshi">Hoshi (Star Ghost)</string>
+
+    <string name="card_import_title">Import .shimeji / .zip Pack</string>
+    <string name="card_import_sub">Select a Shimeji-ee ZIP or .shimeji file (shime1..shime46.png), or tap any .shimeji file directly from your File Manager or Browser.</string>
+    <string name="btn_import_pack">Choose .shimeji or .zip File</string>
+
+    <string name="card_tuning_title">Behavior &amp; Appearance</string>
+    <string name="slider_max_mascots">Max Mascots</string>
+    <string name="slider_size">Mascot Size</string>
+    <string name="slider_speed">Movement Speed</string>
+    <string name="slider_opacity">Opacity</string>
+    <string name="btn_reset_desc">Reset %1$s to default</string>
+
+    <string name="format_count">%1$d</string>
+    <string name="format_dp">%1$d dp</string>
+    <string name="format_speed">%1$.2fx</string>
+    <string name="format_pct">%1$d%%</string>
+
+    <string name="toggle_climb_title">Wall &amp; Ceiling Climb</string>
+    <string name="toggle_climb_sub">Allow mascots to climb screen edges and crawl across the top</string>
+    <string name="toggle_multiply_title">Auto Multiply</string>
+    <string name="toggle_multiply_sub">Occasionally split into a new mascot up to the slot limit</string>
+    <string name="toggle_interact_title">Mascot Interactions</string>
+    <string name="toggle_interact_sub">Mascots greet and bounce when meeting on the floor</string>
+    <string name="toggle_kbd_title">Keyboard Safe Floor</string>
+    <string name="toggle_kbd_sub">Keep mascots above the on-screen keyboard while typing</string>
+    <string name="toggle_ghost_title">Touch Pass-Through</string>
+    <string name="toggle_ghost_sub">Let taps pass straight through mascots to apps underneath</string>
+    <string name="toggle_boot_title">Auto-Start on Boot</string>
+    <string name="toggle_boot_sub">Restore active mascots automatically after device restart</string>
+    <string name="btn_battery">Battery Optimization Settings</string>
+
+    <string name="dialog_overlay_title">Display Over Other Apps</string>
+    <string name="dialog_overlay_msg">ShimejiFree needs the "Display over other apps" permission so mascots can walk and climb on top of your screen.</string>
+    <string name="dialog_open_settings">Open Settings</string>
+    <string name="dialog_cancel">Cancel</string>
+
+    <string name="notif_channel_name">Active Mascots</string>
+    <string name="notif_channel_desc">Controls for running ShimejiFree overlay mascots</string>
+    <string name="notif_title_active">%1$d mascot(s) active</string>
+    <string name="notif_title_paused">Mascots paused</string>
+    <string name="notif_body_active">Drag, fling, or double-tap any mascot on screen</string>
+    <string name="notif_body_paused">Tap Resume to show mascots again</string>
+    <string name="notif_action_pause">Pause</string>
+    <string name="notif_action_resume">Resume</string>
+    <string name="notif_action_spawn">+1</string>
+    <string name="notif_action_stop">Stop</string>
+
+    <string name="msg_need_one_pet">At least 1 mascot must stay selected.</string>
+    <string name="msg_max_slots">Maximum %1$d slots reached.</string>
+    <string name="msg_cloned">Spawned 1 extra mascot.</string>
+    <string name="msg_recalled">All mascots dropped to center.</string>
+    <string name="msg_importing">Importing Shimeji pack…</string>
+    <string name="msg_import_ok">Imported %1$s (%2$d frames).</string>
+    <string name="msg_import_fail">No valid shime1..46 PNG frames found in file.</string>
+    <string name="msg_pack_deleted">Removed %1$s.</string>
+    <string name="msg_reset_done">Reset to default.</string>
+    <string name="msg_enable_overlay_settings">Enable Display over other apps in Android Settings.</string>
+    <string name="msg_battery_open_settings">Set ShimejiFree to Unrestricted for stable overlay.</string>
+    <string name="msg_battery_already_exempt">Already exempt from battery optimization.</string>
+</resources>

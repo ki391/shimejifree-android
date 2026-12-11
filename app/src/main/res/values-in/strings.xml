@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ShimejiFree</string>
+    <string name="app_subtitle">Maskot layar offline tanpa iklan</string>
+    <string name="import_shimeji_action">Impor ke ShimejiFree</string>
+    <string name="tile_label">ShimejiFree</string>
+    <string name="status_desc">Status layanan overlay</string>
+
+    <string name="status_idle">Nonaktif</string>
+    <string name="status_hidden">Dijeda</string>
+    <string name="status_live_count">Aktif (%1$d)</string>
+
+    <string name="btn_launch">Jalankan Maskot</string>
+    <string name="btn_stop">Hentikan Maskot</string>
+    <string name="btn_spawn_one">Tambah +1</string>
+    <string name="btn_recall_all">Panggil Semua</string>
+
+    <string name="card_roster_title">Daftar Aktif (%1$d/%2$d)</string>
+    <string name="card_roster_sub">Ketuk karakter untuk menambah atau melepas dari layar.</string>
+    <string name="badge_builtin">Bawaan orisinal</string>
+    <string name="badge_custom">Impor · %1$d frame</string>
+    <string name="btn_delete_pack_desc">Hapus %1$s</string>
+
+    <string name="mascot_aoi">Aoi (Kucing Roh)</string>
+    <string name="mascot_kumo">Kumo (Rubah Awan)</string>
+    <string name="mascot_mame">Mame (Katak Matcha)</string>
+    <string name="mascot_hoshi">Hoshi (Hantu Bintang)</string>
+
+    <string name="card_import_title">Impor Paket .shimeji / .zip</string>
+    <string name="card_import_sub">Pilih file ZIP atau .shimeji (shime1..shime46.png), atau ketuk langsung file .shimeji dari File Manager maupun Browser.</string>
+    <string name="btn_import_pack">Pilih File .shimeji atau .zip</string>
+
+    <string name="card_tuning_title">Perilaku &amp; Tampilan</string>
+    <string name="slider_max_mascots">Maksimal Maskot</string>
+    <string name="slider_size">Ukuran Maskot</string>
+    <string name="slider_speed">Kecepatan Gerak</string>
+    <string name="slider_opacity">Transparansi</string>
+    <string name="btn_reset_desc">Reset %1$s ke bawaan</string>
+
+    <string name="format_count">%1$d</string>
+    <string name="format_dp">%1$d dp</string>
+    <string name="format_speed">%1$.2fx</string>
+    <string name="format_pct">%1$d%%</string>
+
+    <string name="toggle_climb_title">Panjat Dinding &amp; Langit-langit</string>
+    <string name="toggle_climb_sub">Izinkan maskot memanjat tepi layar dan merayap di bagian atas</string>
+    <string name="toggle_multiply_title">Duplikasi Otomatis</string>
+    <string name="toggle_multiply_sub">Sesekali menggandakan diri hingga batas slot</string>
+    <string name="toggle_interact_title">Interaksi Antar Maskot</string>
+    <string name="toggle_interact_sub">Maskot saling menyapa dan melompat saat bertemu di lantai</string>
+    <string name="toggle_kbd_title">Lantai Aman Keyboard</string>
+    <string name="toggle_kbd_sub">Menjaga maskot tetap di atas keyboard saat mengetik</string>
+    <string name="toggle_ghost_title">Mode Tembus Sentuhan</string>
+    <string name="toggle_ghost_sub">Sentuhan jari tembus langsung ke aplikasi di bawah maskot</string>
+    <string name="toggle_boot_title">Aktif Otomatis Saat Boot</string>
+    <string name="toggle_boot_sub">Memunculkan kembali maskot setelah HP dinyalakan ulang</string>
+    <string name="btn_battery">Pengaturan Optimasi Baterai</string>
+
+    <string name="dialog_overlay_title">Izin Tampil di Atas Aplikasi Lain</string>
+    <string name="dialog_overlay_msg">ShimejiFree memerlukan izin "Tampil di atas aplikasi lain" agar maskot dapat berjalan dan memanjat di layar Anda.</string>
+    <string name="dialog_open_settings">Buka Pengaturan</string>
+    <string name="dialog_cancel">Batal</string>
+
+    <string name="notif_channel_name">Maskot Aktif</string>
+    <string name="notif_channel_desc">Kontrol untuk maskot overlay ShimejiFree</string>
+    <string name="notif_title_active">%1$d maskot aktif</string>
+    <string name="notif_title_paused">Maskot dijeda</string>
+    <string name="notif_body_active">Seret, lempar, atau ketuk dua kali maskot di layar</string>
+    <string name="notif_body_paused">Ketuk Lanjutkan untuk menampilkan maskot lagi</string>
+    <string name="notif_action_pause">Jeda</string>
+    <string name="notif_action_resume">Lanjutkan</string>
+    <string name="notif_action_spawn">+1</string>
+    <string name="notif_action_stop">Berhenti</string>
+
+    <string name="msg_need_one_pet">Minimal 1 maskot harus tetap dipilih.</string>
+    <string name="msg_max_slots">Batas maksimal %1$d slot tercapai.</string>
+    <string name="msg_cloned">Menambahkan 1 maskot.</string>
+    <string name="msg_recalled">Semua maskot dipanggil ke tengah.</string>
+    <string name="msg_importing">Mengimpor paket Shimeji…</string>
+    <string name="msg_import_ok">Berhasil mengimpor %1$s (%2$d frame).</string>
+    <string name="msg_import_fail">Tidak ditemukan gambar shime1..46 PNG yang valid di file ini.</string>
+    <string name="msg_pack_deleted">%1$s dihapus.</string>
+    <string name="msg_reset_done">Dikembalikan ke bawaan.</string>
+    <string name="msg_enable_overlay_settings">Aktifkan izin Tampil di atas aplikasi lain di Pengaturan Android.</string>
+    <string name="msg_battery_open_settings">Atur ShimejiFree ke Tidak Dibatasi agar overlay stabil.</string>
+    <string name="msg_battery_already_exempt">Sudah dikecualikan dari optimasi baterai.</string>
+</resources>
